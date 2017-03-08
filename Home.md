@@ -5,7 +5,7 @@ Pour pouvoir suivre pas à pas cette présentation, il vous faudra vous munir du
 
 ##I-Modélisation des différentes addresses via QGIS
 
-Dans un premier temps, il vous faut récupérer l'ensemble des fichiers adresses des élèves et des collèges. Vous pouvez cliquer [[ici|adresses_smc]]   et des collèges rattaché à leur adresse depuis le csv des adressses on a integre les adresses et visualisé sur qgis. Créer une couche college et eleve. 
+Dans un premier temps, il vous faut récupérer le fichiers adresses des élèves et des collèges. Vous pouvez cliquer [[ici|adresses_smc]] pour récupérer ce fichier en format .csv. Une fois enregistré, lancez QGIS. que vous l'avez enregi des collèges rattaché à leur adresse depuis le csv des adressses on a integre les adresses et visualisé sur qgis. Créer une couche college et eleve. 
 Représentation schématique et agrégé par nom de voies du réseau des voies publiques et privées de Paris et de la Petite Couronne. 
 
 Une voie est un emplacement localisé et dénommé par un arrêté municipal ou, dans le cas d’une voie privée, agréé par une décision administrative.
